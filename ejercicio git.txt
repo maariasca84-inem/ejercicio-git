@@ -1,1 +1,14 @@
-hola 
+ejercicio con git y github
+
+primeros comandos 
+git vonfig --global user.name "maariasca84-inem"
+git vonfig --global user.email maariasca84@inemkennedy.edu.co
+
+git config --list
+clear
+git init
+git status 
+git add .
+git commit -m "esta es mi primera version del archivo"
+git push -u origin master
+git remote add origin https://github.com/maariasca84-inem/ejercicio-git 
